@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Data (too large)
+data/datasets_new/
+data/raw/
+*.csv
+*.edf
+*.npz
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Model artefacts (large)
+catboost_info/
+*.cbm
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log

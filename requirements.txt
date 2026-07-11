@@ -1,0 +1,19 @@
+mne==1.9
+numpy
+matplotlib
+notebook
+ipykernel
+ipympl
+torch
+braindecode
+pandas
+seaborn
+scikit-learn
+scipy
+pylsl
+pyKey
+pynput
+EMD-signal        # CEEMDAN decomposition (PyEMD)
+catboost          # CatBoost classifier
+# braindecode
+# ptytorch
